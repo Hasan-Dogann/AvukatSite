@@ -25,23 +25,23 @@ export function getPage(path) {
     article = articles.find((a) => path === "/makaleler/" + a.slug);
   const pages = {
     "/": [
-      "Lüleburgaz Avukat Mehmet Doğan | Doğan Hukuk Bürosu",
-      "Lüleburgaz avukat Mehmet Doğan. Doğan Hukuk Bürosu: ceza, boşanma, iş, kira, miras ve icra hukuku alanlarında danışmanlık ve dava takibi. Randevu: 0543 605 35 17.",
+      "Doğan Hukuk Bürosu | Avukat Mehmet Doğan",
+      "Doğan Hukuk Bürosu, Avukat Mehmet Doğan. Lüleburgaz, Kırklareli. Büro adresi, iletişim bilgileri ve çalışma alanları.",
       "Anasayfa",
     ],
     "/about": [
-      "Avukat Mehmet Doğan | Hakkımızda | Lüleburgaz",
-      "Lüleburgaz merkezli Doğan Hukuk Bürosu ve Avukat Mehmet Doğan hakkında bilgi alın. Hukuki danışmanlık, dava takibi ve özenli dosya yönetimi.",
+      "Hakkımızda | Doğan Hukuk Bürosu",
+      "Lüleburgaz, Kırklareli’de faaliyet gösteren Doğan Hukuk Bürosu ve Avukat Mehmet Doğan hakkında bilgi.",
       "Hakkımızda",
     ],
     "/services": [
-      "Çalışma Alanları | Lüleburgaz Avukat | Doğan Hukuk Bürosu",
+      "Çalışma Alanları | Doğan Hukuk Bürosu",
       "Doğan Hukuk Bürosu çalışma alanları: ceza, aile ve boşanma, iş, tazminat, gayrimenkul, kira, miras, icra ve idare hukuku. Lüleburgaz, Kırklareli.",
       "Çalışma Alanları",
     ],
     "/contact": [
-      "İletişim ve Randevu | Doğan Hukuk Bürosu | Lüleburgaz",
-      "Avukat Mehmet Doğan iletişim: 0543 605 35 17. Kocasinan Mahallesi, Okullar Caddesi, Lüleburgaz. Adres, yol tarifi ve görüşme talebi.",
+      "İletişim | Doğan Hukuk Bürosu",
+      `Avukat Mehmet Doğan, ${office.street}, Lüleburgaz / Kırklareli. Telefon: ${office.phone}.`,
       "İletişim",
     ],
     "/makaleler": [
@@ -58,8 +58,8 @@ export function getPage(path) {
   let p = pages[path];
   if (service)
     p = [
-      `Lüleburgaz ${service.title} | Avukat Mehmet Doğan`,
-      `${service.shortDescription} Lüleburgaz Doğan Hukuk Bürosu’nda dosya değerlendirmesi ve randevu bilgileri.`,
+      `${service.title} | Doğan Hukuk Bürosu`,
+      service.shortDescription,
       service.title,
     ];
   if (article)
@@ -175,7 +175,7 @@ export function schemaFor(path) {
   if (page.service)
     graph.push({
       "@type": "Service",
-      name: `Lüleburgaz ${page.service.title}`,
+      name: page.service.title,
       description: page.service.shortDescription,
       provider: { "@id": business["@id"] },
       url,

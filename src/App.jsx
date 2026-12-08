@@ -264,19 +264,12 @@ function Home() {
         <div className="hero-lines" />
         <div className="container hero-grid">
           <div className="hero-copy">
-            <Eyebrow>LÜLEBURGAZ · AVUKAT MEHMET DOĞAN</Eyebrow>
             <h1>
-              Haklarınız için
+              Doğan{" "}
               <br />
-              <em>özenle,</em>
-              <br />
-              her adımda.
+              <em>Hukuk Bürosu</em>
             </h1>
-            <p>
-              Lüleburgaz’da avukatlık ve hukuki danışmanlık.
-              <br className="desktop" /> Her dosyaya titiz bir yaklaşım, her
-              aşamada açık iletişim.
-            </p>
+            <p>Avukat Mehmet Doğan</p>
             <div className="hero-actions">
               <a className="button gold" href="/contact">
                 Görüşme için iletişime geçin
@@ -287,10 +280,7 @@ function Home() {
             </div>
             <div className="hero-location">
               <Icon name="pin" />
-              <span>
-                Lüleburgaz, Kırklareli{" "}
-                <span className="location-divider">/</span> Doğan Hukuk Bürosu
-              </span>
+              <span>Lüleburgaz, Kırklareli</span>
             </div>
           </div>
           <Scales />
@@ -662,14 +652,8 @@ function ServiceDetail({ service }) {
   return (
     <>
       <PageHero
-        label={service.title}
-        title={
-          <>
-            Lüleburgaz
-            <br />
-            <em>{service.title}</em>
-          </>
-        }
+        label="Çalışma Alanları"
+        title={service.title}
         description={service.shortDescription}
       />
       <section className="section">
@@ -682,12 +666,7 @@ function ServiceDetail({ service }) {
               width="1000"
               height="600"
             />
-            <h2>
-              {service.title
-                .replace(" Avukatı", "")
-                .replace(/(?<!Hukuku)$/, " Hukuku")}{" "}
-              alanında hukuki destek
-            </h2>
+            <h2>Faaliyet kapsamı</h2>
             {service.content.map((p) => (
               <p key={p}>{p}</p>
             ))}

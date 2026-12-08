@@ -11,7 +11,7 @@ import idareImg from "../assets/idare-hukuku.jpg";
 export const servicesData = [
   {
     slug: "ceza-avukati",
-    title: "Ceza Avukatı",
+    title: "Ceza Hukuku",
     image: cezaImg,
     shortDescription: "Ceza soruşturması ve kovuşturması süreçlerinde hukuki destek.",
     content: [
@@ -22,7 +22,7 @@ export const servicesData = [
   },
   {
     slug: "aile-ve-bosanma-avukati",
-    title: "Aile ve Boşanma Avukatı",
+    title: "Aile ve Boşanma Hukuku",
     image: aileImg,
     shortDescription: "Boşanma, velayet, nafaka ve aile hukukuna ilişkin süreçlerde destek.",
     content: [
@@ -33,7 +33,7 @@ export const servicesData = [
   },
   {
     slug: "tazminat-avukati",
-    title: "Tazminat Avukatı",
+    title: "Tazminat Hukuku",
     image: tazminatImg,
     shortDescription: "Maddi ve manevi tazminat taleplerine ilişkin hukuki süreçlerin takibi.",
     content: [
@@ -44,7 +44,7 @@ export const servicesData = [
   },
   {
     slug: "is-hukuku-avukati",
-    title: "İş Hukuku Avukatı",
+    title: "İş Hukuku",
     image: isHukukuImg,
     shortDescription: "İşçi ve işveren uyuşmazlıklarında hukuki danışmanlık ve dava takibi.",
     content: [
@@ -55,7 +55,7 @@ export const servicesData = [
   },
   {
     slug: "gayrimenkul-avukati",
-    title: "Gayrimenkul Avukatı",
+    title: "Gayrimenkul Hukuku",
     image: gayrimenkulImg,
     shortDescription: "Taşınmazlara ilişkin dava, sözleşme ve uyuşmazlık süreçlerinde destek.",
     content: [
@@ -66,7 +66,7 @@ export const servicesData = [
   },
   {
     slug: "miras-avukati",
-    title: "Miras Avukatı",
+    title: "Miras Hukuku",
     image: mirasImg,
     shortDescription: "Miras paylaşımı, tenkis, vasiyetname ve miras uyuşmazlıklarında destek.",
     content: [
@@ -77,7 +77,7 @@ export const servicesData = [
   },
   {
     slug: "kira-avukati",
-    title: "Kira Avukatı",
+    title: "Kira Hukuku",
     image: kiraImg,
     shortDescription: "Kiracı ve mal sahibi arasındaki uyuşmazlıklarda hukuki destek.",
     content: [
@@ -88,7 +88,7 @@ export const servicesData = [
   },
   {
     slug: "icra-avukati",
-    title: "İcra Avukatı",
+    title: "İcra Hukuku",
     image: icraImg,
     shortDescription: "Alacak takibi, icra işlemleri ve itiraz süreçlerinde hukuki destek.",
     content: [
@@ -99,7 +99,7 @@ export const servicesData = [
   },
   {
     slug: "idare-hukuku-avukati",
-    title: "İdare Hukuku Avukatı",
+    title: "İdare Hukuku",
     image: idareImg,
     shortDescription: "İdari işlemler, iptal davaları ve tam yargı davalarında hukuki destek.",
     content: [
